@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/index.css">
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box; */
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    overflow-y: auto;
+}
+
+main, header, footer {
+    width: 100%;
+}
+
+.one, .second, .third, .four, .fifth, .six, .seven {
+    min-height: 100vh; /* Each main block fills screen height */
+}
+/* <---header--> */
+header {
+    display: flex;
+    flex: .3;
+    justify-content: space-between;
+    background: #ffff;
+}
+
+.header-left {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 40px;
+    color: #E2E2E2;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.header-right {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px;
+    gap: 50px;
+}
+
+.header-right a {
+    color: black;
+    text-decoration: none;
+}
+
+.header-right .button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 45px;
+    width: 110px;
+    font-weight: bold;
+    background: #000;
+    color: white;
+}
+
+/* <---main--> */
+.one {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex: 20;
+    background: #000;
+    color: white;
+    padding: 30PX;
+    gap: 20px;
+}
+
+.first {
+    display: flex;
+    flex-direction: row;
+}
+
+.container {
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    width: 100%;
+    height: 700px;
+    gap: 20px;
+}
+
+.container h2 {
+    padding-top: 30px;
+    font-size: 70px;
+}
+
+p {
+    font-size: 25px;
+}
+
+.img {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+}
+
+.form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 600px;
+    height: 800px;
+    background-color: white;
+    border-radius: 20px;
+
+}
+
+.full-name {
+    display: flex;
+    padding: 10px;
+    gap: 20px;
+}
+
+.first-name {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+label {
+    padding: 10px;
+    color: rgba(0, 0, 0, 0.884);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+input {
+    width: 180px;
+    height: 20px;
+    border-radius: 50px;
+    padding: 30px;
+    margin: 10px;
+    font-size: 20px;
+    border: none;
+    outline: none;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+}
+
+form button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 2.5px;
+}
+
+.btn button {
+    display: flex;
+    width: 90%;
+    height: 70px;
+    border: none;
+    outline: none;
+    background-color: #FF0048;
+    border-radius: 50px;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.btn button:hover {
+    background-color: #000;
+}
+
+.second {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 1000px;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+    font-size: 30px;
+}
+
+.group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 90%;
+    gap: 50px;
+    padding-left: 100px;
+    /* padding-right: 50px; */
+
+}
+
+.paragraph-1 {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: 500px;
+    padding: 50px;
+}
+
+
+.third {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 300px;
+    gap: 50px;
+
+}
+
+.mobile {
+    padding: 20px;
+    width: 500px;
+    height: 300px;
+    padding: 50px;
+
+}
+
+.desktop {
+    padding: 20px;
+    width: 500px;
+    height: 300px;
+}
+
+.multiple {
+    padding: 20px;
+    width: 500px;
+    height: 300px;
+}
+
+
+.four {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    height: 1000px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+.four-left {
+    display: flex;
+    flex-direction: column;
+    height: 700px;
+    flex: 1;
+    gap: 120px;
+
+}
+
+.text-h1 {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.four-left h2 {
+    padding-top: 30px;
+    font-size: 70px;
+}
+
+.both-btn {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    flex-direction: row;
+    width: 100%;
+    height: 70px;
+    border: none;
+    outline: none;
+    /* background-color: #FF0048; */
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    gap: 50px;
+}
+
+
+.btn-get button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 70px;
+    border: none;
+    outline: none;
+    background-color: #FF0048;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.btn-talk button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 70px;
+    border: none;
+    outline: none;
+    /* background-color: black; */
+    color: black;
+    border: 1px solid black;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.btn-talk button:hover {
+    background: #000;
+    color: white;
+}
+
+.four-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 700px;
+    flex: 1;
+
+}
+
+.fifth {
+    height: 900px;
+}
+
+.process {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 40px;
+}
+
+h5 {
+    color: #ff0048;
+}
+
+.number {
+    display: flex;
+    padding-left: 90px;
+    gap: 40px;
+
+}
+
+.down {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    width: 500px;
+    margin: 10px;
+    height: 600px;
+    gap: 50px;
+
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    height: 200px;
+    width: 200px;
+    border-radius: 100px;
+    background-color: #fbe0e8;
+    color: #FF0048;
+    font-size: 50px;
+}
+
+.app {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+}
+
+.six {
+    height: 1000px;
+    padding-left: 90px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+
+.phone {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    flex-direction: row;
+    width: 750px;
+    margin: 10px;
+    height: 300px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    padding: 40px;
+    background-color: white;
+}
+
+
+.pic {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    flex: 1;
+    width: 100%;
+    height: 100%;
+    margin-top: 50px;
+}
+
+.para {
+    flex: 4;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 100%;
+    height: 100%;
+    margin-top: 100px;
+    gap: 20px;
+}
+
+.seven {
+    background: #000;
+    height: 1500px;
+    padding: 50px;
+}
+
+.team {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.more {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    flex-direction: column;
+    width: 750px;
+    margin: 10px;
+    height: 300px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    padding: 40px;
+    background-color: white;
+}
+
+.top {
+    display: flex;
+    flex: 1;
+    width: 100%;
+    height: 100%;
+    gap: 50px;
+    padding-top: 70px;
+    padding-left: 50px;
+}
+
+.top svg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box-plus {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #F7F7FB;
+    width: 80px;
+    height: 80px;
+    font-size: 30px;
+    border-radius: 10px;
+}
+
+
+.btm {
+    flex: 1;
+    width: 100%;
+    height: 100%;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+/* <---footer--> */
+footer {
+    height: 650px;
+    padding: 100px;
+}
+
+.top-first {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 50%;
+    gap: 200px;
+}
+
+.integrat {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.p-more {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.new {
+    display: flex;
+    gap: 20px;
+    gap: 10px;
+}
+
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    width: 100%;
+    height: 100px;
+    gap: 50px;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    font-size: 20px;
+}
+
+.bottom-first {
+    display: flex;
+    width: 100%;
+    height: 30%;
+}
+
+
+.btm-left{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex: 1;
+    height: 100%;
+    gap: 50px;
+
+}
+
+.btm-left a{
+    text-decoration: none;
+    color: #000;
+}
+
+.btm-right{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex: 1;
+}
+
+.btm-right a{
+    text-decoration: none;
+    color: #000;
+}
+</style>
+</head>
+
+<body>
+    <header>
+        <h1 class="header-left">Leader Page</h1>
+        <nav class="header-right">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Contact</a>
+            <a class="button" href="#">Get started</a>
+        </nav>
+    </header>
+    <main class="one">
+        <div class="first">
+            <div class="container">
+                <h2>A dedicated <br> team to grow <br> your company</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa rerum vel similique commodi <br> alias?
+                    Ab
+                    accusantium nihil sunt aspernatur, corporis, quo voluptates praesentium nam quasi <br> saepe iusto
+                    vel cum
+                    ipsum.</p>
+                <div class="img">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="45" height="40" fill="blue" viewBox="0 0 16 16">
+                        <path d="M16 8a8 8 0 1 1-16 0 8 8 0 0 1 16 0zM7 10.5l5-5-.7-.7L7 9.1 4.7 6.8l-.7.7L7 10.5z" />
+                    </svg>
+                    <p>Emin nunc faucibus a pellentesque sit amet</p>
+                </div>
+                <div class="img">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="45" height="40" fill="blue" viewBox="0 0 16 16">
+                        <path d="M16 8a8 8 0 1 1-16 0 8 8 0 0 1 16 0zM7 10.5l5-5-.7-.7L7 9.1 4.7 6.8l-.7.7L7 10.5z" />
+                    </svg>
+                    <p>Emin nunc faucibus a pellentesque sit amet</p>
+                </div>
+                <div class="img">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="45" height="40" fill="blue" viewBox="0 0 16 16">
+                        <path d="M16 8a8 8 0 1 1-16 0 8 8 0 0 1 16 0zM7 10.5l5-5-.7-.7L7 9.1 4.7 6.8l-.7.7L7 10.5z" />
+                    </svg>
+                    <p>Emin nunc faucibus a pellentesque sit amet</p>
+                </div>
+            </div>
+            <div class="form">
+                <form action="#">
+                    <div class="full-name">
+                        <div class="first-name">
+                            <label for="name">First Name</label>
+                            <input type="name" for="name" id="First Name" placeholder="First name">
+                        </div>
+                        <div class="first-name">
+                            <label for="name">Last Name</label>
+                            <input type="name" for="name" id="Last Name" placeholder="Last name">
+                        </div>
+                    </div>
+                    <div class="full-name">
+                        <div class="first-name">
+                            <label for="email">Email</label>
+                            <input type="email" for="email" id="EmailName" placeholder="Emaxple@gmail.com">
+                        </div>
+                        <div class="first-name">
+                            <label for="number">Phone</label>
+                            <input type="number" for="number" id="Phone Name" placeholder="(+855) 123456789">
+                        </div>
+                    </div>
+                    <div class="full-name">
+                        <div class="first-name">
+                            <label for="text">Company</label>
+                            <input type="text" for="text" id="text" placeholder="Company">
+                        </div>
+                        <div class="first-name">
+                            <label for="text">Role</label>
+                            <input type="text" for="text" id="text" placeholder="Role">
+                        </div>
+                    </div>
+                    <div class="btn">
+                        <button>Get started</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+    </main>
+    <main class="second">
+        <div class="title">
+            <h2>Trusted by smart people in more than 140 </h2>
+            <h2>countries</h2>
+        </div>
+        <div class="group">
+            <div class="paragraph-1">
+                <p><q>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero eos ex neque reprehenderit omnis hic
+                        dolores perspiciatis natus quo rerum! Architecto delectus voluptatem placeat praesentium laborum
+                        mollitia, quo nostrum saepe.!</q></p><br><br>
+                <b style="font-size: 25px;">Master Yoda <br></b>
+                <p> COO & Grand Master</p><br><br>
+                <img style="font-weight: 20px;"
+                    src="https://cdn.prod.website-files.com/6516bc940db8f4a1d243e56a/6516bc940db8f4a1d243e584_Group%20851.png"
+                    alt="">
+            </div>
+            <div style="border-left: 2px solid rgba(0, 0, 0, 0.348);border-right: 2px solid rgba(0, 0, 0, 0.348);"
+                class="paragraph-1">
+                <p><q>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Magni similique eum quasi! Ab quaerat
+                        incidunt, sapiente deleniti eum magni cumque.</q>
+                </p><br><br><br><br><br>
+                <b style="font-size: 25px;">Master Yoda <br></b>
+                <p> COO & Grand <br> Master</p><br><br><br><br>
+                <img src="https://cdn.prod.website-files.com/6516bc940db8f4a1d243e56a/6516bc940db8f4a1d243e586_Group%20857.png"
+                    alt="">
+            </div>
+            <div class="paragraph-1">
+                <p><q>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt soluta corporis magni tenetur
+                        sunt pariatur nihil perspiciatis eligendi praesentium, ullam odio dolorem at mollitia
+                        tempore?</q></p><br><br><br><br><br>
+                <b style="font-size: 25px;">Master Yoda <br></b>
+                <p> COO & Grand Master</p><br><br>
+                <img src="https://cdn.prod.website-files.com/6516bc940db8f4a1d243e56a/6516bc940db8f4a1d243e585_Group%20862.png"
+                    alt="">
+            </div>
+        </div>
+    </main>
+    <main class="third">
+        <div class="mobile">
+            <img src="https://cdn.prod.website-files.com/6516bc940db8f4a1d243e56a/6516bc940db8f4a1d243e574_icon-brix-template-Mobile.svg"
+                alt=""><br><br><br>
+            <h2>Mobile app</h2><br><br>
+            <p>Lorem ipsum dolor sit amet consecte turole adipiscing elit semper dalaracc lacus velolte facilisis
+                volutpat est velitolm.</p><br>
+        </div>
+        <div class="desktop">
+            <img src="https://cdn.prod.website-files.com/6516bc940db8f4a1d243e56a/6516bc940db8f4a1d243e576_icon-brix-template-Desktop.svg"
+                alt=""><br><br><br>
+            <h2>Desktop app</h2><br><br>
+            <p>Lorem ipsum dolor sit amet consecte turole adipiscing elit semper dalaracc lacus velolte facilisis
+                volutpat est velitolm.</p>
+        </div>
+        <div class="multiple">
+            <img src="https://cdn.prod.website-files.com/6516bc940db8f4a1d243e56a/6516bc940db8f4a1d243e577_icon-brix-template-Users.svg"
+                alt=""><br><br><br>
+            <h2>Multiple users</h2><br><br>
+            <p>Lorem ipsum dolor sit amet consecte turole adipiscing elit semper dalaracc lacus velolte facilisis
+                volutpat est velitolm.</p>
+        </div>
+    </main>
+    <main class="four">
+        <div class="four-left">
+            <div class="text-h1">
+                <h2>A sedicated team <br>to grow your <br>company</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aperiam, voluptate atque quis quae culpa
+                    maxime dolor aspernatur similique minus soluta assumenda qui magnam temporibus vel sint? Tempora
+                    aliquam fuga odio
+                </p>
+            </div>
+            <div class="both-btn">
+                <div class="btn-get">
+                    <button class="btn-4">Get started</button>
+                </div>
+                <div class="btn-talk">
+                    <button class="btn-5">Talk to sales</button>
+                </div>
+            </div>
+        </div>
+        <div class="four-right">
+            <img style="font-weight: 300;"
+                src="https://cdn.prod.website-files.com/6516bc940db8f4a1d243e56a/6516bc940db8f4a1d243e57d_7f9aa1de77efa7d3daa30c01f6cef28f.jpg"
+                alt="">
+        </div>
+    </main>
+    <main class="fifth">
+        <div class="process">
+            <h5>OUR PROCESS</h5>
+            <h2>Get started as easy as 1,2,3</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ut a accusamus voluptatibus </p>
+            <p>
+                totam earum
+                nesciunt saepe cupiditate adipisci nihil ad.
+            </p>
+        </div>
+        <div class="number">
+            <div class="down">
+                <div class="box">
+                    <div class="number-1">
+                        <h1>1</h1>
+                    </div>
+                </div>
+                <div class="app">
+                    <h3 style="font-size: 30px;">Download our free app</h3>
+                    <h3 style="font-size: 30px;">app</h3>
+                    <p style="padding-top: 50px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam sequi
+                        doloremque aut laboriosam quam placeat?</p>
+                </div>
+            </div>
+            <div class="down">
+                <div class="box">
+                    <div class="number-1">
+                        <h1>2</h1>
+                    </div>
+                </div>
+                <div class="app">
+                    <h3 style="font-size: 30px;">Create an account</h3>
+                    <p style="padding-top: 50px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam sequi
+                        doloremque aut laboriosam quam placeat?</p>
+                </div>
+            </div>
+            <div class="down">
+                <div class="box">
+                    <div class="number-1">
+                        <h1>3</h1>
+                    </div>
+                </div>
+                <div class="app">
+                    <h3 style="font-size: 30px;">Enjoy our app</h3>
+                    <p style="padding-top: 50px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam sequi
+                        doloremque aut laboriosam quam placeat?</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <main class="six">
+        <div style="gap: 10px;" class="process">
+            <h2>Browse our set of feature</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ut a accusamus voluptatibus </p>
+            <p>
+                totam earum
+                nesciunt saepe cupiditate adipisci nihil ad.
+            </p>
+        </div>
+        <div class="menu">
+            <div class="phone">
+                <div class="pic">
+                    <img style="border-radius: 10px;"
+                        src="https://cdn.prod.website-files.com/6516bc940db8f4a1d243e56a/6516bc940db8f4a1d243e574_icon-brix-template-Mobile.svg"
+                        alt="">
+                </div>
+                <div class="para">
+                    <h3 style="font-size: 30px;">Mobile app</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium accusamus cumque vel fugiat
+                        ipsa nesciunt laudantium tempore quidem eaque quas labore sapiente accusantium, maxime, error,
+                        earum sint repudiandae neque iste..</p>
+                </div>
+            </div>
+            <div class="phone">
+                <div class="pic">
+                    <img style="border-radius: 10px;"
+                        src="https://cdn.prod.website-files.com/6516bc940db8f4a1d243e56a/6516bc940db8f4a1d243e576_icon-brix-template-Desktop.svg"
+                        alt="">
+                </div>
+                <div class="para">
+                    <h3 style="font-size: 30px;">Desktop app</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium accusamus cumque vel fugiat
+                        ipsa nesciunt laudantium tempore quidem eaque quas labore sapiente accusantium, maxime, error,
+                        earum sint repudiandae neque iste..</p>
+                </div>
+            </div>
+            <div class="phone">
+                <div class="pic">
+                    <img style="border-radius: 10px;"
+                        src="https://cdn.prod.website-files.com/6516bc940db8f4a1d243e56a/6516bc940db8f4a1d243e577_icon-brix-template-Users.svg"
+                        alt="">
+                </div>
+                <div class="para">
+                    <h3 style="font-size: 30px;">Multiple users</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium accusamus cumque vel fugiat
+                        ipsa nesciunt laudantium tempore quidem eaque quas labore sapiente accusantium, maxime, error,
+                        earum sint repudiandae neque iste..</p>
+                </div>
+            </div>
+            <div class="phone">
+                <div class="pic">
+                    <img style="border-radius: 10px;"
+                        src="https://cdn.prod.website-files.com/6516bc940db8f4a1d243e56a/6516c7ecab329bb0ec2f7206_icon-brix-template-Gear.svg"
+                        alt="">
+                </div>
+                <div class="para">
+                    <h3 style="font-size: 40px;">Inegrations</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium accusamus cumque vel fugiat
+                        ipsa nesciunt laudantium tempore quidem eaque quas labore sapiente accusantium, maxime, error,
+                        earum sint repudiandae neque iste..</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <main class="seven">
+        <div class="team">
+            <div class="more">
+                <div class="top">
+                    <p style="font-size: 30px; display: flex;justify-content: flex-start;align-items: flex-start;">Why is Webflow the best nocode tool?</p>
+                    <div class="box-plus">
+                        <svg  xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="none" stroke="currentColor"
+                            stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="24" y1="8" x2="24" y2="40"></line>
+                            <line x1="8" y1="24" x2="40" y2="24"></line>
+                        </svg>
+
+                    </div>
+                </div>
+                <div class="btm">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere harum molestiae et tempora, eos possimus voluptatum aliquam incidunt amet quam eaque provident totam culpa, unde quod. Ipsa aliquid deleniti maxime.</p>
+                </div>
+            </div>
+            <div class="more">
+                <div class="top">
+                    <p style="font-size: 30px; display: flex;justify-content: flex-start;align-items: flex-start;">How to launch a Webflow website?</p>
+                    <div class="box-plus">
+                        <svg  xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="none" stroke="currentColor"
+                            stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="24" y1="8" x2="24" y2="40"></line>
+                            <line x1="8" y1="24" x2="40" y2="24"></line>
+                        </svg>
+
+                    </div>
+                </div>
+                <div class="btm">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere harum molestiae et tempora, eos possimus voluptatum aliquam incidunt amet quam eaque provident totam culpa, unde quod. Ipsa aliquid deleniti maxime.</p>
+                </div>
+            </div>
+            <div class="more">
+                <div class="top">
+                    <p style="font-size: 30px; display: flex;justify-content: flex-start;align-items: flex-start;">When did Webflow was founded?</p>
+                    <div class="box-plus">
+                        <svg  xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="none" stroke="currentColor"
+                            stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="24" y1="8" x2="24" y2="40"></line>
+                            <line x1="8" y1="24" x2="40" y2="24"></line>
+                        </svg>
+
+                    </div>
+                </div>
+                <div class="btm">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere harum molestiae et tempora, eos possimus voluptatum aliquam incidunt amet quam eaque provident totam culpa, unde quod. Ipsa aliquid deleniti maxime.</p>
+                </div>
+            </div>
+            <div class="more">
+                <div class="top">
+                    <p style="font-size: 30px; display: flex;justify-content: flex-start;align-items: flex-start;">Who founded BRIX Templates?</p>
+                    <div class="box-plus">
+                        <svg  xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="none" stroke="currentColor"
+                            stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="24" y1="8" x2="24" y2="40"></line>
+                            <line x1="8" y1="24" x2="40" y2="24"></line>
+                        </svg>
+
+                    </div>
+                </div>
+                <div class="btm">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere harum molestiae et tempora, eos possimus voluptatum aliquam incidunt amet quam eaque provident totam culpa, unde quod. Ipsa aliquid deleniti maxime.</p>
+                </div>
+            </div>
+            <div class="more">
+                <div class="top">
+                    <Is style="font-size: 30px; display: flex;justify-content: flex-start;align-items: flex-start;">Is NoCode the future of the web?</p>
+                    <div class="box-plus">
+                        <svg  xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="none" stroke="currentColor"
+                            stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="24" y1="8" x2="24" y2="40"></line>
+                            <line x1="8" y1="24" x2="40" y2="24"></line>
+                        </svg>
+
+                    </div>
+                </div>
+                <div class="btm">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere harum molestiae et tempora, eos possimus voluptatum aliquam incidunt amet quam eaque provident totam culpa, unde quod. Ipsa aliquid deleniti maxime.</p>
+                </div>
+            </div>
+            <div class="more">
+                <div class="top">
+                    <p style="font-size: 30px; display: flex;justify-content: flex-start;align-items: flex-start;">Who are the Wbflow founder?</p>
+                    <div class="box-plus">
+                        <svg  xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="none" stroke="currentColor"
+                            stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="24" y1="8" x2="24" y2="40"></line>
+                            <line x1="8" y1="24" x2="40" y2="24"></line>
+                        </svg>
+
+                    </div>
+                </div>
+                <div class="btm">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere harum molestiae et tempora, eos possimus voluptatum aliquam incidunt amet quam eaque provident totam culpa, unde quod. Ipsa aliquid deleniti maxime.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="top-first">
+            <div class="integrat">
+                <h3 style="font-size: 30px;">INTEGRATIONS</h3>
+                <div class="p-more">
+                    <p>Pricing</p>
+                    <p>Integrations</p>
+                    <p>Affilliate Programs</p>
+                    <div class="new">
+                        <p>Agency Partners</p>
+                        <p style="width: 70px; height: 40px; color: white; background: #000; display: flex; justify-content: center;align-items: center; border-radius: 20px;">New</p>
+                    </div>
+                </div>
+            </div>
+            <div class="integrat">
+                <h3 style="font-size: 30px;">MARKETING</h3>
+                <div class="p-more">
+                    <p>Entrepreneur</p>
+                    <p>Online marketer</p>
+                    <p>Marketing manager</p>
+                </div>
+            </div>
+            <div class="integrat">
+                <h3 style="font-size: 30px;">HEAD</h3>
+                <div class="p-more">
+                    <p>About</p>
+                    <p>Careers</p>
+                    <p>API Docs</p>
+                </div>
+            </div>
+            <div class="integrat">
+                <h3 style="font-size: 30px;">SOLUTIONS</h3>
+                <div class="p-more">
+                    <p>Entrepreneur</p>
+                    <p>Online marketer</p>
+                    <p>Marketing manager</p>
+                </div>
+            </div>
+            <div class="integrat">
+                <h3 style="font-size: 30px;">EDITORS</h3>
+                <div class="p-more">
+                    <p>Entrepreneur</p>
+                    <p>Online marketer</p>
+                </div>
+            </div>
+        </div>
+        <div class="center">
+            <a style="color: #000;" href="#">English</a>
+            <li>
+                <a style="color: #000;text-decoration: none;" href="#">Espanol</a>
+            </li>
+            <li>
+                            <a style="color: #000; text-decoration: none;" href="#">Francais</a>
+            </li>
+        </div>
+        <div class="bottom-first">
+            <div class="btm-left">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Security Information</a>
+                <a href="#">Integrations</a>
+            </div>
+            <div class="btm-right">
+                <a href="#">Copyright © 2022</a>
+            </div>
+       </div>
+    </footer>
+</body>
+
+</html>
